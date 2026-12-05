@@ -1,0 +1,80 @@
+{
+    "version":  "1.1.1",
+    "minecraft":  "1.21.1",
+    "loader":  {
+                   "type":  "fabric",
+                   "version":  "0.20.1"
+               },
+    "files":  [
+                  {
+                      "path":  "mods/CaixasCobblemon-1.5.5.jar",
+                      "url":  "https://github.com/galoxdbr89/Eternal-Cobblemon-Mobile-Updates/releases/download/eternal-pack-1.1.1/CaixasCobblemon-1.5.5.jar",
+                      "size":  1318728,
+                      "sha256":  "6bc147200b8f8855c1f64e4bada7bfacf1945ef6ae279b1d9710e5780a78f1e1",
+                      "sha1":  "719a0f96eaca7c9a7ec99c7a91a2660884422e10",
+                      "previousPath":  "mods/CaixasCobblemon-1.5.0.jar",
+                      "previousSha1":  "10d4d1e43fda17b1668fa1784aa89627e2e699e7",
+                      "keep":  false
+                  },
+                  {
+                      "path":  "mods/eternal-pad-0.1.0-alpha.8.jar",
+                      "url":  "https://github.com/galoxdbr89/Eternal-Cobblemon-Mobile-Updates/releases/download/eternal-pack-1.1.1/eternal-pad-0.1.0-alpha.8.jar",
+                      "size":  57723,
+                      "sha256":  "9809bacb6822470b199ff9206a0b046a4c3ff3758376f2a92fc285118a3808b0",
+                      "sha1":  "9565cb92c2f5bf34a84ac07fbe96e8661938dae7",
+                      "previousPath":  "mods/eternal-pad-0.1.0-alpha.7.jar",
+                      "previousSha1":  "98ceb6abb934dc6412b366180d92053a0ce8f541",
+                      "keep":  false
+                  },
+                  {
+                      "path":  "mods/eternalraids-0.2.1.jar",
+                      "url":  "https://github.com/galoxdbr89/Eternal-Cobblemon-Mobile-Updates/releases/download/eternal-pack-1.1.1/eternalraids-0.2.1.jar",
+                      "size":  141663,
+                      "sha256":  "d159811972138440c5a98dece04a8523b5bba29fbfb3340e4c945ed7bd3fcab5",
+                      "sha1":  "a2a28099ba561566d8d32ef19e75fa6b9887d7cc",
+                      "previousPath":  "mods/eternalraids-0.2.0.jar",
+                      "previousSha1":  "a5835311a0c9b225ef6d1567ef02bb5b9ec018c9",
+                      "keep":  false
+                  },
+                  {
+                      "path":  "mods/fabric-api-0.116.18-1.21.1.jar",
+                      "url":  "https://github.com/galoxdbr89/Eternal-Cobblemon-Mobile-Updates/releases/download/eternal-pack-1.1.1/fabric-api-0.116.18-1.21.1.jar",
+                      "size":  2453884,
+                      "sha256":  "1cb46442dda6d3be9979a2619610eb1c1f6641cd7ed7cb3eec058589ce9eed46",
+                      "sha1":  "584d303f646287ee6be059ecb2fc451255be9ee9",
+                      "previousPath":  "mods/fabric-api-0.116.17+1.21.1.jar",
+                      "previousSha1":  "810b2b0195371a012906241d8b85a32a1d6de53c",
+                      "keep":  false
+                  },
+                  {
+                      "path":  "mods/GaloProtection-1.21.1-0.1.10.jar",
+                      "url":  "https://github.com/galoxdbr89/Eternal-Cobblemon-Mobile-Updates/releases/download/eternal-pack-1.1.1/GaloProtection-1.21.1-0.1.10.jar",
+                      "size":  102690,
+                      "sha256":  "0835244ea428acb07dd7eac46c1ad56a92e78de0e74adc5f6dac8ad28253749b",
+                      "sha1":  "8f40957e43213d3521ca8caa5c63ef331319a58f",
+                      "previousPath":  "mods/GaloProtection-1.21.1-0.1.7.jar",
+                      "previousSha1":  "0ee5ccd018d6a6b48ae316b45ca533045f8bd5c7",
+                      "keep":  false
+                  },
+                  {
+                      "path":  "mods/MultiMundos-Fabric-1.21.1-0.3.0-alpha.10.jar",
+                      "url":  "https://github.com/galoxdbr89/Eternal-Cobblemon-Mobile-Updates/releases/download/eternal-pack-1.1.1/MultiMundos-Fabric-1.21.1-0.3.0-alpha.10.jar",
+                      "size":  421833,
+                      "sha256":  "53a1ac70ca6cb4a2e4d0c601e03025ef29e5182b15be290ccbecaffd45a9c8e4",
+                      "sha1":  "82a0afac0cf3a5e1c02fd645b604eaf3668ddd27",
+                      "previousPath":  "mods/MultiMundos-Fabric-1.21.1-0.3.0-alpha.8.jar",
+                      "previousSha1":  "37cf2dcb2262bc32e711ef2ae4379e883dce7b03",
+                      "keep":  false
+                  },
+                  {
+                      "path":  "mods/sodium-fabric-0.8.14-beta.3-mc1.21.1.jar",
+                      "url":  "https://github.com/galoxdbr89/Eternal-Cobblemon-Mobile-Updates/releases/download/eternal-pack-1.1.1/sodium-fabric-0.8.14-beta.3-mc1.21.1.jar",
+                      "size":  1578363,
+                      "sha256":  "cd9cffc2499ca80b64cfdcb2a906542ffbf5c023de7f3cba487ac56fea58d12a",
+                      "sha1":  "1291977c6adf83781e8580c6bb7315e0322d7064",
+                      "previousPath":  "mods/sodium-fabric-0.8.13+mc1.21.1.jar",
+                      "previousSha1":  "003c114c85ca88ef3362e018deb6aca0c682d6a1",
+                      "keep":  false
+                  }
+              ]
+}
